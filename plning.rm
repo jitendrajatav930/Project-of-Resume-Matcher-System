@@ -1,0 +1,55 @@
+(1)   first stap
+intall ----  streamlit run app.py
+
+make the file name --- app.py
+code
+----------------- code---------------
+import streamlit as st
+
+st.set_page_config(page_title="ATS Resume Matcher", page_icon="🧠")
+
+st.title("🧠 AI-Powered Resume Matcher")
+st.write("Compare your **Resume** and a **Job Description**, and check how well they match!")
+
+# Text inputs
+job_description = st.text_area("📝 Paste Job Description Here", height=200)
+resume_text = st.text_area("📄 Paste Resume Text Here", height=200)
+
+# When button is clicked
+if st.button("🔍 Match Resume"):
+    if job_description and resume_text:
+        # Demo similarity score (you can improve it later)
+        import random
+        score = round(random.uniform(60, 95), 2)
+
+        st.success(f"✅ Match Score: {score}%")
+
+        if score >= 80:
+            st.balloons()
+            st.info("🎉 Great match! You're likely a good fit for this role.")
+        else:
+            st.warning("🔍 Resume might need improvements to match the job better.")
+    else:
+        st.error("❗ Please fill in both the resume and job description.")
+-----------------end code------------------
+
+Ab PowerShell/CMD me likho: commd ---   streamlit run app.py
+(2)stap
+intall ------- PowerShell me likho:----- PowerShell me likho:
+
+file name -- app.py
+
+PowerShell me likho:--- streamlit run app.py
+
+
+-----------------------------------------------------------
+Responsibilities:
+Code Development: Write code based on design specifications and requirements, focusing on clarity and efficiency. 
+Testing and Debugging: Participate in testing and debugging software, identifying and resolving issues. 
+Collaboration: Work with senior developers and other team members to achieve project goals. 
+Documentation: Contribute to documentation of code and project processes. 
+Learning: Continuously learn new programming languages and technologies. 
+Problem Solving: Identify and propose solutions to technical problems. 
+Quality Assurance: Contribute to ensuring the quality and reliability of the software. 
+
+
